@@ -1,4 +1,4 @@
-# Raspberry Pi Hosting for Scribe Backend
+# Raspberry Pi Hosting for Backends
 
 my render bill for hosting scribe was $25 a month. with a raspberry pi, its $0 :)
 
