@@ -1,0 +1,12 @@
+sudo nano /etc/systemd/system/scribe-web.service
+sudo nano /etc/systemd/system/scribe-worker.service
+
+nano ~/deploy.sh
+
+chmod +x ~/deploy.sh
+
+sudo systemctl daemon-reload
+sudo systemctl enable scribe-web.service
+sudo systemctl enable scribe-worker.service
+sudo systemctl start scribe-web.service
+sudo systemctl start scribe-worker.service
